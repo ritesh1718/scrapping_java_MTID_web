@@ -108,7 +108,7 @@ public class MTID_Cat13_Page10To84 {
             System.out.println("Loading page 1 (direct GET)...");
             Document doc = fetchWithRetry(BASE_LIST_URL, 5);
 
-           // Skip pages 1–89 without scraping
+           //gi Skip pages 1–89 without scraping
             for (int p = 2; p <= 89; p++) {
                 System.out.println("Navigating to page " + p + " (skip)");
                 doc = postPage(doc, p, 5);
